@@ -1,1 +1,0 @@
-package com.mysite.sbb.user;
