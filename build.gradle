@@ -8,10 +8,8 @@ group = 'com.mysite'
 version = '0.0.1-SNAPSHOT'
 description = 'sbb project for Spring Boot'
 
-java {
-	toolchain {
-		languageVersion = JavaLanguageVersion.of(21)
-	}
+java { 
+    sourceCompatibility = '19'
 }
 
 repositories {
